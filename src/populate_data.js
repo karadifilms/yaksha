@@ -73,7 +73,7 @@ function add_search_results_to_dom_object(search_output, search_state) {
     tag_a.href = data[i]['prathilink'];
     let img = document.createElement('img');
     img.className = 'thumbnail_img';
-    img.src = 'thumbnails/' + data[i]['prathifileid'] + '.png';
+    img.src = 'public/thumbnails/' + data[i]['prathifileid'] + '.png';
     tag_a.appendChild(img);
     thumbnail.appendChild(tag_a)
 
@@ -171,5 +171,5 @@ function main(data) {
 }
 
 // usage
-let table_data = get_data_from_json("table_data.json");
+let table_data = get_data_from_json("public/table_data.json");
 Promise.resolve(table_data).then(main);
